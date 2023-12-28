@@ -33,3 +33,7 @@ sudo letsencrypt certonly -a webroot --webroot-path=/usr/share/nginx/website.com
 5. sudo nginx -t
 
 6. sudo service nginx restart
+
+
+Sample NGINX Config:  https://github.com/yongzhihuang/PentaCode/blob/master/HTTPSIn10MinutesWithLetsencrypt/sample-nginx-config
+
